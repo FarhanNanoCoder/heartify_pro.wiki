@@ -19,9 +19,10 @@ App Screens:
     * getStatusColor(int,int)
 
 3. Utils
-   >Helpers
-   * getRecordsFromDB(Context)
-   * getRecordsFromDB(Context,List<Record>)
+   > Helpers
+     * getRecordsFromDB(Context)
+     * getRecordsFromDB(Context,List<Record>)
+   > RecordComparatorOnSystolicPressure
 
 4. adaptors
    * RecordListAdaptor
