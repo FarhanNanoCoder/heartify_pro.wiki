@@ -61,7 +61,7 @@ App Screens:
    > ExtraActions
 
 3. Adding Unit Testing 
-  * RecordListTest
+  * MainActivityTest
     > testAddRecord
     > testUpdateRecord
     > testDeleteRecord
@@ -70,31 +70,3 @@ App Screens:
     > testAddRecordToDb
     > testUpdateRecordToDb
     > testDeleteRecordFromDb
-
-1. Adding UI Testing 
-  * MainActivityTest
-
-     > Adding Recycler view adaptor
-     > Putting necessary functions in ViewHolder
-
-       *  Edit option
-
-       *  Delete option
-
-       *  OnClick option
-
-
-2. Create/Update Record Screen
-   > Adding necessary input fields with constraints
-   > Adding features
-
-       * Create
-
-       * Update
-
-       * Load
-
-###  Adding Unit Testing
-
-
-
