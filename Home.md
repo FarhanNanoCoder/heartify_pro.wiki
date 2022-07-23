@@ -15,8 +15,10 @@ App Screens:
 
 2. Utils
    > Helpers
-    * getStatus(int,int)
-    * getStatusColor(int,int)
+     * getStatus(int,int)
+
+     * getStatusColor(int,int)
+   > RecordComparatorOnSystolicPressure
 
 3. Utils
    > Helpers
