@@ -24,7 +24,6 @@ App Screens:
    > Helpers
      * getRecordsFromDB(Context)
      * getRecordsFromDB(Context,List<Record>)
-   > RecordComparatorOnSystolicPressure
 
 4. adaptors
    * RecordListAdaptor
