@@ -48,7 +48,32 @@ App Screens:
 4. Summing up CRUD operations
 
 ###  Adding necessary views Phase: 4
-3. Coe activity
+1. Adding Unit Testing 
+  * RecordListTest
+    > testAddRecord
+    > testAddRecordException
+    > testGetRecords
+    > testGetSortedRecords
+    > testDeleteRecord
+    > testUpdateRecord
+2. Adding necessary classes for test
+   > CustomRecyclerViewAction
+   > ExtraActions
+
+3. Adding Unit Testing 
+  * RecordListTest
+    > testAddRecord
+    > testUpdateRecord
+    > testDeleteRecord
+    > testDetails
+    > testIntentOpen
+    > testAddRecordToDb
+    > testUpdateRecordToDb
+    > testDeleteRecordFromDb
+
+1. Adding UI Testing 
+  * MainActivityTest
+
      > Adding Recycler view adaptor
      > Putting necessary functions in ViewHolder
 
